@@ -1,0 +1,10 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: course-service
+
+logging:
+  level:
+    com.microservices: DEBUG
